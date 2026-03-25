@@ -1,0 +1,11 @@
+..\..\output\main.o: ..\..\User\main.c
+..\..\output\main.o: ..\..\Drivers\./SYSTEM/sys/sys.h
+..\..\output\main.o: ..\..\Drivers\CMSIS\Device\STM32F407\Include\stm32f4xx.h
+..\..\output\main.o: ..\..\Drivers\CMSIS\Device\STM32F407\Include\stm32f407xx.h
+..\..\output\main.o: ..\..\Drivers\CMSIS\Include\core_cm4.h
+..\..\output\main.o: D:\APP\MDK\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\main.o: ..\..\Drivers\CMSIS\Include\cmsis_version.h
+..\..\output\main.o: ..\..\Drivers\CMSIS\Include\cmsis_compiler.h
+..\..\output\main.o: ..\..\Drivers\CMSIS\Include\cmsis_armcc.h
+..\..\output\main.o: ..\..\Drivers\CMSIS\Include\mpu_armv7.h
+..\..\output\main.o: ..\..\Drivers\CMSIS\Device\STM32F407\Include\system_stm32f4xx.h

@@ -1,0 +1,317 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.36.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 3284306656@qq.com, 1, LIC=9N0DY-IPF3C-QIK5M-XETMZ-C9LMT-G9G3S
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.36.0.0
+Toolchain Path:  D:\APP\MDK\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.36.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.9.0
+Dialog DLL:      TCM.DLL V1.53.0.0
+ 
+<h2>Project:</h2>
+E:\STM32\project\Projects\MDK-ARM\project.uvprojx
+Project File Date:  03/17/2026
+
+<h2>Output:</h2>
+  
+Warning: *** SUPPORT EXPIRED, NEW PRODUCT SERIAL NUMBER REQUIRED ***
+         *** Running with Code Size Limit: 32K                   ***
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\APP\MDK\ARM\ARMCC\Bin'
+Rebuild target 'Template'
+compiling delay.c...
+assembling startup_stm32f407xx.s...
+compiling usart.c...
+compiling main.c...
+compiling sys.c...
+compiling event_groups.c...
+..\..\Middlewares\FreeRTOS\event_groups.c(204): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( ( uxBitsToWaitFor & eventEVENT_BITS_CONTROL_BYTES ) == 0 );
+..\..\Middlewares\FreeRTOS\event_groups.c(205): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( uxBitsToWaitFor != 0 );
+..\..\Middlewares\FreeRTOS\event_groups.c(208): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( !( ( xTaskGetSchedulerState() == taskSCHEDULER_SUSPENDED ) && ( xTicksToWait != 0 ) ) );
+..\..\Middlewares\FreeRTOS\event_groups.c(330): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( xEventGroup );
+..\..\Middlewares\FreeRTOS\event_groups.c(331): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( ( uxBitsToWaitFor & eventEVENT_BITS_CONTROL_BYTES ) == 0 );
+..\..\Middlewares\FreeRTOS\event_groups.c(332): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( uxBitsToWaitFor != 0 );
+..\..\Middlewares\FreeRTOS\event_groups.c(335): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( !( ( xTaskGetSchedulerState() == taskSCHEDULER_SUSPENDED ) && ( xTicksToWait != 0 ) ) );
+..\..\Middlewares\FreeRTOS\event_groups.c(481): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( xEventGroup );
+..\..\Middlewares\FreeRTOS\event_groups.c(482): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( ( uxBitsToClear & eventEVENT_BITS_CONTROL_BYTES ) == 0 );
+..\..\Middlewares\FreeRTOS\event_groups.c(545): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( xEventGroup );
+..\..\Middlewares\FreeRTOS\event_groups.c(546): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( ( uxBitsToSet & eventEVENT_BITS_CONTROL_BYTES ) == 0 );
+..\..\Middlewares\FreeRTOS\event_groups.c(633): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxEventBits );
+..\..\Middlewares\FreeRTOS\event_groups.c(645): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( pxTasksWaitingForBits->xListEnd.pxNext != ( const ListItem_t * ) &( pxTasksWaitingForBits->xListEnd ) );
+..\..\Middlewares\FreeRTOS\event_groups.c: 13 warnings, 0 errors
+compiling croutine.c...
+compiling list.c...
+compiling stream_buffer.c...
+..\..\Middlewares\FreeRTOS\stream_buffer.c(250): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( xBufferSizeBytes > sbBYTES_TO_STORE_MESSAGE_LENGTH );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(256): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( xBufferSizeBytes > 0 );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(259): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xTriggerLevelBytes <= xBufferSizeBytes );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(389): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(427): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(473): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(503): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(535): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(553): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pvTxData );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(554): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(569): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xRequiredSpace > xDataLengthBytes );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(617): warning:  #223-D: function "printf" declared implicitly
+                      configASSERT( pxStreamBuffer->xTaskWaitingToSend == NULL );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(682): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pvTxData );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(683): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(775): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pvRxData );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(776): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(811): warning:  #223-D: function "printf" declared implicitly
+                  configASSERT( pxStreamBuffer->xTaskWaitingToReceive == NULL );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(877): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(898): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( xBytesAvailable == 0 );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(919): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pvRxData );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(920): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1026): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1050): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1086): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1117): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxStreamBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1148): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( xCount > ( size_t ) 0 );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1156): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( ( xHead + xFirstLength ) <= pxStreamBuffer->xLength );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1164): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( ( xCount - xFirstLength ) <= pxStreamBuffer->xLength );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1194): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( xCount != ( size_t ) 0 );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1203): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( xFirstLength <= xCount );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1204): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( ( xTail + xFirstLength ) <= pxStreamBuffer->xLength );
+..\..\Middlewares\FreeRTOS\stream_buffer.c(1267): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( memset( pucBuffer, ( int ) xWriteValue, xBufferSizeBytes ) == pucBuffer );
+..\..\Middlewares\FreeRTOS\stream_buffer.c: 32 warnings, 0 errors
+compiling queue.c...
+..\..\Middlewares\FreeRTOS\queue.c(272): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(325): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( xReturn != pdFAIL );
+..\..\Middlewares\FreeRTOS\queue.c(454): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( pxNewQueue );
+..\..\Middlewares\FreeRTOS\queue.c(643): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( pxMutex );
+..\..\Middlewares\FreeRTOS\queue.c(699): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( pxMutex );
+..\..\Middlewares\FreeRTOS\queue.c(795): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( xHandle );
+..\..\Middlewares\FreeRTOS\queue.c(814): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(815): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( !( ( pvItemToQueue == NULL ) && ( pxQueue->uxItemSize != ( UBaseType_t ) 0U ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(816): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( !( ( xCopyPosition == queueOVERWRITE ) && ( pxQueue->uxLength != 1 ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(819): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( !( ( xTaskGetSchedulerState() == taskSCHEDULER_SUSPENDED ) && ( xTicksToWait != 0 ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1026): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(1027): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( !( ( pvItemToQueue == NULL ) && ( pxQueue->uxItemSize != ( UBaseType_t ) 0U ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1028): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( !( ( xCopyPosition == queueOVERWRITE ) && ( pxQueue->uxLength != 1 ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1165): warning:  #223-D: function "printf" declared implicitly
+                  configASSERT( cTxLock != queueINT8_MAX );
+..\..\Middlewares\FreeRTOS\queue.c(1197): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(1201): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue->uxItemSize == 0 );
+..\..\Middlewares\FreeRTOS\queue.c(1206): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( !( ( pxQueue->uxQueueType == queueQUEUE_IS_MUTEX ) && ( pxQueue->u.xSemaphore.xMutexHolder != NULL ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1333): warning:  #223-D: function "printf" declared implicitly
+                  configASSERT( cTxLock != queueINT8_MAX );
+..\..\Middlewares\FreeRTOS\queue.c(1361): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( ( pxQueue ) );
+..\..\Middlewares\FreeRTOS\queue.c(1365): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( !( ( ( pvBuffer ) == NULL ) && ( ( pxQueue )->uxItemSize != ( UBaseType_t ) 0U ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1370): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( !( ( xTaskGetSchedulerState() == taskSCHEDULER_SUSPENDED ) && ( xTicksToWait != 0 ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1507): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( ( pxQueue ) );
+..\..\Middlewares\FreeRTOS\queue.c(1511): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue->uxItemSize == 0 );
+..\..\Middlewares\FreeRTOS\queue.c(1516): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( !( ( xTaskGetSchedulerState() == taskSCHEDULER_SUSPENDED ) && ( xTicksToWait != 0 ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1586): warning:  #223-D: function "printf" declared implicitly
+                              configASSERT( xInheritanceOccurred == pdFALSE );
+..\..\Middlewares\FreeRTOS\queue.c(1724): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( ( pxQueue ) );
+..\..\Middlewares\FreeRTOS\queue.c(1728): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( !( ( ( pvBuffer ) == NULL ) && ( ( pxQueue )->uxItemSize != ( UBaseType_t ) 0U ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1733): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( !( ( xTaskGetSchedulerState() == taskSCHEDULER_SUSPENDED ) && ( xTicksToWait != 0 ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1873): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(1874): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( !( ( pvBuffer == NULL ) && ( pxQueue->uxItemSize != ( UBaseType_t ) 0U ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1941): warning:  #223-D: function "printf" declared implicitly
+                  configASSERT( cRxLock != queueINT8_MAX );
+..\..\Middlewares\FreeRTOS\queue.c(1968): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(1969): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( !( ( pvBuffer == NULL ) && ( pxQueue->uxItemSize != ( UBaseType_t ) 0U ) ) );
+..\..\Middlewares\FreeRTOS\queue.c(1970): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue->uxItemSize != 0 ); /* Can't peek a semaphore. */
+..\..\Middlewares\FreeRTOS\queue.c(2019): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( xQueue );
+..\..\Middlewares\FreeRTOS\queue.c(2036): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(2053): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(2064): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(2410): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(2451): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( pxQueue );
+..\..\Middlewares\FreeRTOS\queue.c(2760): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xQueue );
+..\..\Middlewares\FreeRTOS\queue.c(2808): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xQueue );
+..\..\Middlewares\FreeRTOS\queue.c(2838): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xQueue );
+..\..\Middlewares\FreeRTOS\queue.c(3029): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( pxQueueSetContainer ); /* LCOV_EXCL_BR_LINE */
+..\..\Middlewares\FreeRTOS\queue.c(3030): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( pxQueueSetContainer->uxMessagesWaiting < pxQueueSetContainer->uxLength );
+..\..\Middlewares\FreeRTOS\queue.c(3062): warning:  #223-D: function "printf" declared implicitly
+                  configASSERT( cTxLock != queueINT8_MAX );
+..\..\Middlewares\FreeRTOS\queue.c: 46 warnings, 0 errors
+compiling tasks.c...
+compiling port.c...
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(233): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( uxCriticalNesting == ~0UL );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(318): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( configMAX_SYSCALL_INTERRUPT_PRIORITY );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(323): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( portCPUID != portCORTEX_M7_r0p1_ID );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(324): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( portCPUID != portCORTEX_M7_r0p0_ID );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(349): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( ucMaxPriorityValue == ( configKERNEL_INTERRUPT_PRIORITY & ucMaxPriorityValue ) );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(369): warning:  #223-D: function "printf" declared implicitly
+                      configASSERT( ( portMAX_PRIGROUP_BITS - ulMaxPRIGROUPValue ) == __NVIC_PRIO_BITS );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(378): warning:  #223-D: function "printf" declared implicitly
+                      configASSERT( ( portMAX_PRIGROUP_BITS - ulMaxPRIGROUPValue ) == configPRIO_BITS );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(422): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( uxCriticalNesting == 1000UL );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(438): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( ( portNVIC_INT_CTRL_REG & portVECTACTIVE_MASK ) == 0 );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(445): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( uxCriticalNesting );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(791): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( ucCurrentPriority >= ucMaxSysCallPriority );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(807): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( ( portAIRCR_REG & portPRIORITY_GROUP_MASK ) <= ulMaxPRIGROUPValue );
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c(482): error: A1586E: Bad operand types (UnDefOT, Constant) for operator (
+..\..\Middlewares\FreeRTOS\portable\RVDS\ARM_CM4F\port.c: 12 warnings, 0 errors
+compiling timers.c...
+..\..\Middlewares\FreeRTOS\timers.c(281): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xReturn );
+..\..\Middlewares\FreeRTOS\timers.c(363): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( ( xTimerPeriodInTicks > 0 ) );
+..\..\Middlewares\FreeRTOS\timers.c(395): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xTimer );
+..\..\Middlewares\FreeRTOS\timers.c(437): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( ( xTimerTaskHandle != NULL ) );
+..\..\Middlewares\FreeRTOS\timers.c(446): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xTimer );
+..\..\Middlewares\FreeRTOS\timers.c(456): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xTimer );
+..\..\Middlewares\FreeRTOS\timers.c(477): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xTimer );
+..\..\Middlewares\FreeRTOS\timers.c(502): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xTimer );
+..\..\Middlewares\FreeRTOS\timers.c(512): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xTimer );
+..\..\Middlewares\FreeRTOS\timers.c(774): warning:  #223-D: function "printf" declared implicitly
+                          configASSERT( pxCallback );
+..\..\Middlewares\FreeRTOS\timers.c(857): warning:  #223-D: function "printf" declared implicitly
+                          configASSERT( ( pxTimer->xTimerPeriodInTicks > 0 ) );
+..\..\Middlewares\FreeRTOS\timers.c(984): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xTimer );
+..\..\Middlewares\FreeRTOS\timers.c(1009): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xTimer );
+..\..\Middlewares\FreeRTOS\timers.c(1026): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( xTimer );
+..\..\Middlewares\FreeRTOS\timers.c(1076): warning:  #223-D: function "printf" declared implicitly
+              configASSERT( xTimerQueue );
+..\..\Middlewares\FreeRTOS\timers.c: 15 warnings, 0 errors
+compiling heap_4.c...
+..\..\Middlewares\FreeRTOS\portable\MemMang\heap_4.c(156): warning:  #223-D: function "printf" declared implicitly
+                          configASSERT( ( xWantedSize & portBYTE_ALIGNMENT_MASK ) == 0 );
+..\..\Middlewares\FreeRTOS\portable\MemMang\heap_4.c(207): warning:  #223-D: function "printf" declared implicitly
+                          configASSERT( ( ( ( size_t ) pxNewBlockLink ) & portBYTE_ALIGNMENT_MASK ) == 0 );
+..\..\Middlewares\FreeRTOS\portable\MemMang\heap_4.c(272): warning:  #223-D: function "printf" declared implicitly
+      configASSERT( ( ( ( size_t ) pvReturn ) & ( size_t ) portBYTE_ALIGNMENT_MASK ) == 0 );
+..\..\Middlewares\FreeRTOS\portable\MemMang\heap_4.c(292): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( ( pxLink->xBlockSize & xBlockAllocatedBit ) != 0 );
+..\..\Middlewares\FreeRTOS\portable\MemMang\heap_4.c(293): warning:  #223-D: function "printf" declared implicitly
+          configASSERT( pxLink->pxNextFreeBlock == NULL );
+..\..\Middlewares\FreeRTOS\portable\MemMang\heap_4.c: 5 warnings, 0 errors
+"..\..\Output\project.axf" - 1 Error(s), 124 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.15.0.pack
+                Keil.STM32F4xx_DFP.2.15.0
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  D:\APP\MDK\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include
+
+<h2>Collection of Component Files used:</h2>
+Target not created.
+Build Time Elapsed:  00:00:04
+</pre>
+</body>
+</html>
